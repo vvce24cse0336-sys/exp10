@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        REGISTRY = "localhost:5000"
+        REGISTRY = "localhost:6000"
         IMAGE_NAME = "anil-demo-app"
     }
 
