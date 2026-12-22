@@ -3,7 +3,7 @@ pipeline {
     agent any
 
    environment {
-        REGISTRY   = "localhost:5000"
+        REGISTRY   = "localhost:5001"
         IMAGE_NAME = "anil-demo-app"
         PATH = "/bin:/usr/bin:/usr/sbin:/sbin:/usr/local/bin:/opt/homebrew/bin:/Users/anishkmahadevan/.docker/bin:${env.PATH}"
     }
